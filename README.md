@@ -1,7 +1,7 @@
 # Internship Task 01: Crypto Exchange Setup
 
 ## Status
-Completed ✅
+Completed
 
 ## Description
 I have successfully created and verified my account on CoinSwitch Kuber as part of the Future Interns Blockchain Track.
